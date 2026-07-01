@@ -7,8 +7,14 @@ if choice1=="right":
     ''').lower()
     if choice2=="wait":
         choice3=input('''Alright, a boat takes you to the other side?
-        \nNow where to go: right, left or front?''').lower()
-        
+        \nNow where to go: right, left or front, choose path?''').lower()
+        if choice3=="front":
+            choice4= input('''
+            Right choice! Now there are three doors in front of you: red , blue and green.
+            Choose one of them:
+            ''')
+        else:
+            print("A beast eats you. Game over!")
     else:
         print(":( you drowned...Game over!")
     
