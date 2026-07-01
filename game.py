@@ -13,10 +13,16 @@ if choice1=="right":
             Right choice! Now there are three doors in front of you: red , blue and green.
             Choose one of them:
             ''')
+            if choice4=="red" or choice4== "blue":
+                print("There was fire behind the door,Game over!")
+            elif:
+                print("Hurrah! :) You won...\nYour score is 5/5")\
+            else:
+                print("Wrong input,you lost progress...\nGame over!\nScore=0/5")
         else:
-            print("A beast eats you. Game over!")
+            print("A beast eats you. Game over!\nScore=3/5")
     else:
-        print(":( you drowned...Game over!")
+        print(":( you drowned...Game over! \nScore=2/5 ")
     
 else:
-    print("You fall into a pit... Game over! :(/score:1/5")
+    print("You fall into a pit... Game over! :(/nScore=1/5")
